@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Список задач</h1>
+
+<div id="message"></div>
+<div id="loading">⏳ Завантаження...</div>
+
+<form id="addForm" novalidate>
+    <input id="field1" placeholder="Назва задачі" maxlength="100">
+    <label><input id="field2" type="checkbox"> Виконана</label>
+    <button type="submit">Додати</button>
+</form>
+
+<div id="dataList"></div>
+
+<script src="{{ url_for('static', filename='js/api-demo.js') }}"></script>
+{% endblock %}

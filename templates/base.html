@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Список задач</title>
+    <style>
+        body { font-family: system-ui, sans-serif; background: #f2f4f8; color: #1f2933; margin: 0; padding: 16px; }
+        main { max-width: 600px; margin: 0 auto; }
+        form { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+        #field1 { flex: 1; min-width: 200px; padding: 10px; border: 1px solid #cbd2d9; border-radius: 6px; }
+        button { padding: 10px 16px; border: 0; border-radius: 6px; background: #2563eb; color: #fff; cursor: pointer; }
+        button:disabled { opacity: .5; }
+        .item { background: #fff; border-radius: 8px; padding: 4px 16px; margin: 10px 0; box-shadow: 0 1px 3px #0002; overflow-wrap: anywhere; }
+        .empty-state { padding: 16px 0; color: #616e7c; }
+        #loading, #message { display: none; padding: 10px; margin-bottom: 10px; border-radius: 6px; }
+        #loading.show, #message.show { display: block; }
+        #message.success { color: #14632b; background: #dcf5e3; }
+        #message.error { color: #9b1c1c; background: #fde2e2; }
+    </style>
+</head>
+<body>
+<main>
+    {% block content %}{% endblock %}
+</main>
+</body>
+</html>
